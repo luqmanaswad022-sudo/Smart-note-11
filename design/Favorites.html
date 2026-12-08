@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Notes — Favorites</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="298bbeac8756536d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5E6AD2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F1EFFF',
+        'on-primary-container': '#2E3AA2',
+        'surface': '#F8F9FA',
+        'surface-card': '#FFFFFF',
+        'surface-muted': '#EBF1FB',
+        'on-surface': '#1A1D1F',
+        'on-surface-muted': '#686E76',
+        'outline': '#DCE3EC',
+        'outline-subtle': '#EBF1FB',
+        'work-container': '#EEF0FF',
+        'on-work-container': '#003EA8',
+        'personal-container': '#E6F7ED',
+        'on-personal-container': '#005320',
+        'ideas-container': '#FFEDE3',
+        'on-ideas-container': '#6E3900',
+        'school-container': '#F7EDFF',
+        'on-school-container': '#5A00C6',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FFEDEA',
+        'on-danger-container': '#93000B',
+        'star': '#F59E0B',
+        'star-container': '#FFEEDE',
+        'on-star-container': '#653E00',
+        'success': '#12843C',
+        'success-container': '#E6F7ED',
+        'on-success-container': '#005320',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[430px] mx-auto bg-surface flex flex-col">
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-10 bg-surface px-page-margin pt-4 pb-3 flex items-center gap-gutter-md">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to home" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-card text-on-surface border border-outline/70 shadow-[0_2px_10px_rgba(26,29,31,0.04)] hover:bg-surface-muted transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Favorites</h1>
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-star-container text-on-star-container" aria-label="Starred notes">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+        </span>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pb-8 flex flex-col gap-section">
+      <!-- Search Bar -->
+      <!-- COMPONENT: searchbar-standard -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-2.5 w-full bg-surface-card rounded-lg px-4 py-3 border border-outline/70 shadow-[0_2px_10px_rgba(26,29,31,0.04)] focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15 transition-colors duration-state-change ease-state-change">
+        <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center text-on-surface-muted shrink-0">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <input id="favorites-search-input" type="search" aria-label="Search favorite notes" placeholder="Search favorite notes..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:ring-0 focus:outline-none">
+      </form>
+
+      <!-- 2-Column Masonry Grid of Favorited Notes -->
+      <section aria-label="Favorited notes" class="columns-2 gap-gutter-md">
+        <!-- Favorite 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="break-inside-avoid mb-gutter-md bg-surface-card rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.04)] flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-sm text-on-surface text-balance" data-design-text-token="title-sm">Q4 Product Roadmap</h2>
+              <span class="material-symbols-outlined text-[18px] text-star shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Favorited">star</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-muted line-clamp-3 text-pretty" data-design-text-token="body-sm">Finalize mobile sync milestones, offline cache strategy, and design review dates before Friday.</p>
+          </div>
+          <footer class="flex items-center justify-between gap-1.5 pt-1">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-work-container text-on-work-container font-label text-label-sm" data-design-text-token="label-sm">Work</span>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Dec 8</span>
+          </footer>
+        </article>
+
+        <!-- Favorite 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="break-inside-avoid mb-gutter-md bg-surface-card rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.04)] flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-sm text-on-surface text-balance" data-design-text-token="title-sm">Voice-to-Task App Concept</h2>
+              <span class="material-symbols-outlined text-[18px] text-star shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Favorited">star</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-muted line-clamp-3 text-pretty" data-design-text-token="body-sm">Whisper-powered morning brain dump that splits errands, calendar reminders, and reading links automatically.</p>
+          </div>
+          <footer class="flex items-center justify-between gap-1.5 pt-1">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-ideas-container text-on-ideas-container font-label text-label-sm" data-design-text-token="label-sm">Ideas</span>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Dec 8</span>
+          </footer>
+        </article>
+
+        <!-- Favorite 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="break-inside-avoid mb-gutter-md bg-surface-card rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.04)] flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-sm text-on-surface text-balance" data-design-text-token="title-sm">Design Critique Notes</h2>
+              <span class="material-symbols-outlined text-[18px] text-star shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Favorited">star</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-muted line-clamp-3 text-pretty" data-design-text-token="body-sm">Simplify onboarding steps from 5 screens to 3, increase card padding on 390px viewports, and test contrast.</p>
+          </div>
+          <footer class="flex items-center justify-between gap-1.5 pt-1">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-work-container text-on-work-container font-label text-label-sm" data-design-text-token="label-sm">Work</span>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Dec 4</span>
+          </footer>
+        </article>
+
+        <!-- Favorite 4 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="break-inside-avoid mb-gutter-md bg-surface-card rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.04)] flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-sm text-on-surface text-balance" data-design-text-token="title-sm">Thesis Outline</h2>
+              <span class="material-symbols-outlined text-[18px] text-star shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Favorited">star</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-muted line-clamp-3 text-pretty" data-design-text-token="body-sm">Abstract draft, methodology comparison table, and bibliography citations for advisor review.</p>
+          </div>
+          <footer class="flex items-center justify-between gap-1.5 pt-1">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-school-container text-on-school-container font-label text-label-sm" data-design-text-token="label-sm">School</span>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Dec 2</span>
+          </footer>
+        </article>
+
+        <!-- Favorite 5 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="break-inside-avoid mb-gutter-md bg-surface-card rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.04)] flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <h2 class="font-title text-title-sm text-on-surface text-balance" data-design-text-token="title-sm">2027 Reading Goals</h2>
+              <span class="material-symbols-outlined text-[18px] text-star shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Favorited">star</span>
+            </header>
+            <p class="font-body text-body-sm text-on-surface-muted line-clamp-3 text-pretty" data-design-text-token="body-sm">The Design of Everyday Things, Designing Data-Intensive Applications, and Four Thousand Weeks.</p>
+          </div>
+          <footer class="flex items-center justify-between gap-1.5 pt-1">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-personal-container text-on-personal-container font-label text-label-sm" data-design-text-token="label-sm">Personal</span>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Nov 24</span>
+          </footer>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

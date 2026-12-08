@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Notes — Trash</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="298bbeac8756536d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5E6AD2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F1EFFF',
+        'on-primary-container': '#2E3AA2',
+        'surface': '#F8F9FA',
+        'surface-card': '#FFFFFF',
+        'surface-muted': '#EBF1FB',
+        'on-surface': '#1A1D1F',
+        'on-surface-muted': '#686E76',
+        'outline': '#DCE3EC',
+        'outline-subtle': '#EBF1FB',
+        'work-container': '#EEF0FF',
+        'on-work-container': '#003EA8',
+        'personal-container': '#E6F7ED',
+        'on-personal-container': '#005320',
+        'ideas-container': '#FFEDE3',
+        'on-ideas-container': '#6E3900',
+        'school-container': '#F7EDFF',
+        'on-school-container': '#5A00C6',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FFEDEA',
+        'on-danger-container': '#93000B',
+        'star': '#F59E0B',
+        'star-container': '#FFEEDE',
+        'on-star-container': '#653E00',
+        'success': '#12843C',
+        'success-container': '#E6F7ED',
+        'on-success-container': '#005320',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[430px] mx-auto bg-surface flex flex-col">
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-10 bg-surface px-page-margin pt-4 pb-3 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to home" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-card text-on-surface border border-outline/70 shadow-[0_2px_10px_rgba(26,29,31,0.04)] hover:bg-surface-muted transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </button>
+        <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Trash</h1>
+      </div>
+
+      <button type="button" class="px-3 py-1.5 rounded-md font-label text-label-lg text-danger hover:bg-danger-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+        Empty Trash
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pb-8 flex flex-col gap-gutter-lg">
+      <!-- Info Banner -->
+      <div class="flex items-center gap-2.5 px-4 py-3 rounded-lg bg-surface-muted border border-outline/70 text-on-surface-muted" role="status">
+        <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">info</span>
+        <p class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">Notes in Trash are automatically deleted after 30 days.</p>
+      </div>
+
+      <!-- Deleted Notes List -->
+      <section aria-label="Deleted notes" class="flex flex-col gap-gutter-md">
+        <!-- Deleted Card 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-surface-card/85 rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.03)] flex flex-col gap-3">
+          <header class="flex items-start justify-between gap-2">
+            <h2 class="font-title text-title-sm text-on-surface/85" data-design-text-token="title-sm">Old Sprint Retro</h2>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums shrink-0" data-design-text-token="mono-sm">Deleted 2 days ago</span>
+          </header>
+          <p class="font-body text-body-sm text-on-surface-muted line-clamp-2 text-pretty" data-design-text-token="body-sm">Action items from the October sprint review, deployment checklist, and velocity notes.</p>
+          <footer class="flex items-center justify-between gap-2 pt-1">
+            <button type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change ease-state-change" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restore</span>
+              Restore
+            </button>
+            <button type="button" aria-label="Delete Forever" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-danger-container text-on-danger-container hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]">delete_forever</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Deleted Card 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-surface-card/85 rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.03)] flex flex-col gap-3">
+          <header class="flex items-start justify-between gap-2">
+            <h2 class="font-title text-title-sm text-on-surface/85" data-design-text-token="title-sm">Draft Newsletter Intro</h2>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums shrink-0" data-design-text-token="mono-sm">Deleted 5 days ago</span>
+          </header>
+          <p class="font-body text-body-sm text-on-surface-muted line-clamp-2 text-pretty" data-design-text-token="body-sm">Early opening paragraph ideas for the November community update and feature highlights.</p>
+          <footer class="flex items-center justify-between gap-2 pt-1">
+            <button type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change ease-state-change" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restore</span>
+              Restore
+            </button>
+            <button type="button" aria-label="Delete Forever" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-danger-container text-on-danger-container hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]">delete_forever</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Deleted Card 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full bg-surface-card/85 rounded-lg p-4 border border-outline/60 shadow-[0_2px_10px_rgba(26,29,31,0.03)] flex flex-col gap-3">
+          <header class="flex items-start justify-between gap-2">
+            <h2 class="font-title text-title-sm text-on-surface/85" data-design-text-token="title-sm">Chem Lab Prep Notes</h2>
+            <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums shrink-0" data-design-text-token="mono-sm">Deleted 12 days ago</span>
+          </header>
+          <p class="font-body text-body-sm text-on-surface-muted line-clamp-2 text-pretty" data-design-text-token="body-sm">Titration molarity calculations and safety sheet reminders for Thursday afternoon lab.</p>
+          <footer class="flex items-center justify-between gap-2 pt-1">
+            <button type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change ease-state-change" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restore</span>
+              Restore
+            </button>
+            <button type="button" aria-label="Delete Forever" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-danger-container text-on-danger-container hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]">delete_forever</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

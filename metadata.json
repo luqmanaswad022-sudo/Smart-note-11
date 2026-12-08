@@ -1,0 +1,6 @@
+{
+  "name": "Smart Notes",
+  "description": "A clean, fast notes workspace with pinned notes, favorites, category filtering, formatting shortcuts, trash recovery, and adaptive light and dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
